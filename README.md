@@ -1,4 +1,4 @@
-Markdown
+
 # Sistema de Control de Préstamos de Equipo Tecnológico
 
 Proyecto integrador para la asignatura **Taller de Base de Datos**.  
